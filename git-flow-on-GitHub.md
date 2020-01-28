@@ -1,5 +1,3 @@
-# git-flow on GitHub
-
 ## Problem
 
 - GitHubのPRはスリードットdiffなので、git-flowにそって、`release-xxx` を `master` と `develop` 双方にマージしていると、その後の `release-xxx` ブランチのPRでも、すでにマージ済みのコードがdiffに現れてしまう
